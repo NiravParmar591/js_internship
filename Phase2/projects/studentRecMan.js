@@ -169,7 +169,7 @@ while (true) {
         studManager.viewSortStuds(paramStr[0]);
     }
     else if (command === "help") {
-        console.log("COMMANDS\n- add\n- view\n- sort <id | age | total>\n- update <id>\n- delete <id>\n- exit\n- help");
+        console.log("COMMANDS\n- add <name> <age> <math-marks> <science-marks> <english-marks>\n- view\n- sort <id | age | total>\n- update <id>\n- delete <id>\n- exit\n- help");
     }
     else if (command === "exit") {
         console.log("End of program");
